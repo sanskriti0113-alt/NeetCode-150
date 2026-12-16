@@ -17,6 +17,6 @@ def isAnagram(s: str, t: str) -> bool:
 #     return True
 # space complexity - O(n)
 # time complexity- O(n^2)
-s="a"
+s="ab"
 t="ab"
 print(isAnagram(s,t))
