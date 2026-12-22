@@ -7,7 +7,7 @@ def isPalindrome(s: str) -> bool:
         return True
     else:
         return False
-    #time complexity - O(n)
+    #time complexity
     
 # def isPalindrome(self, s: str) -> bool:
 #         l, r = 0, len(s) - 1
